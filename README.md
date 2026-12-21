@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007C89,100:00F0FF&height=220&section=header&text=ARAVIND%20S&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=Python%20Backend%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20%2F%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Aravind S"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,100:00B8D4&height=200&section=header&text=ARAVIND%20S&fontSize=64&fontColor=0D1117&fontAlignY=40&desc=Python%20Backend%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20%2F%20Computer%20Vision&descSize=18&descAlignY=68&animation=fadeIn" width="100%" alt="Aravind S"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Aravind+%F0%9F%91%8B;I+build+secure+web+platforms;Face+recognition+%26+computer+vision;Software+that+talks+to+real+hardware" alt="typing intro"/>
 
-<a href="https://github.com/saravind7890-coder?tab=repositories"><img src="https://img.shields.io/badge/Repositories-00F0FF?style=for-the-badge&logo=github&logoColor=black" alt="Repositories"/></a>
+<a href="https://github.com/saravind7890-coder?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Repositories"/></a>
 <img src="https://img.shields.io/badge/Chennai%2C%20India-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00F0FF" alt="Chennai, India"/>
 <img src="https://komarev.com/ghpvc/?username=saravind7890-coder&color=00F0FF&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
 
@@ -72,7 +72,6 @@ class Aravind:
 
 <img src="https://streak-stats.demolab.com?user=saravind7890-coder&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=00F0FF&dates=8B949E&border=00F0FF&stroke=007C89" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saravind7890-coder&bg_color=0D1117&color=00F0FF&line=00F0FF&point=FFFFFF&area=true&area_color=00F0FF&hide_border=true" width="100%" alt="contribution graph"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:007C89,100:0D1117&height=120&section=footer" width="100%" alt="footer"/>
 
