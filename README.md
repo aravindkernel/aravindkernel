@@ -1,24 +1,26 @@
 <div align="center">
 
-<img src="hero-amber.gif" width="100%" alt="ARAVIND KERNEL"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=700&color=FF8A3D&center=true&vCenter=true&width=760&lines=Aravind+S+%7C+AI+%26+Computer+Vision+Engineer;Python+%E2%80%A2+Java+Spring+Boot+%E2%80%A2+Rust;Software+that+talks+to+real+hardware;Writing+an+operating+system+in+Rust" alt="intro"/>
-
-<br/>
-
-<img src="avatar-amber.gif" width="300" alt="kernel core"/>
+<img src="hero-board.jpg" width="100%" alt="ARAVIND KERNEL"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Chennai%2C%20India-05060A?style=for-the-badge&logo=googlemaps&logoColor=FF8A3D" alt="Chennai%2C%20India"/>
-<img src="https://img.shields.io/badge/Open%20to%20work-05060A?style=for-the-badge&logo=hackthebox&logoColor=FF8A3D" alt="Open%20to%20work"/>
-<img src="https://komarev.com/ghpvc/?username=aravindkernel&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=700&color=5BA150&center=true&vCenter=true&width=760&lines=Aravind+S+%7C+AI+%26+Computer+Vision+Engineer;Python+%E2%80%A2+Java+Spring+Boot+%E2%80%A2+Rust;Software+that+talks+to+real+hardware;Writing+an+operating+system+in+Rust" alt="intro"/>
+
+<br/>
+
+<img src="avatar-board.jpg" width="260" alt="AK"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Chennai%2C%20India-0B0F0C?style=for-the-badge&logo=googlemaps&logoColor=5BA150" alt="Chennai%2C%20India"/>
+<img src="https://img.shields.io/badge/Open%20to%20work-0B0F0C?style=for-the-badge&logo=hackthebox&logoColor=5BA150" alt="Open%20to%20work"/>
+<img src="https://komarev.com/ghpvc/?username=aravindkernel&color=5BA150&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
 
 </div>
 
 ---
 
-## <img src="https://api.iconify.design/ph/terminal-window-bold.svg?color=%23FF8A3D" width="26" height="26" align="center" alt=""/> &nbsp;About
+## <img src="https://api.iconify.design/ph/terminal-window-bold.svg?color=%235BA150" width="26" height="26" align="center" alt=""/> &nbsp;About
 
 
 
@@ -38,7 +40,7 @@ I build software that has to work on real hardware, in real buildings, for
 people who are not developers: gates that open, cameras that recognise a face,
 cabinets that unlock, cards that print. Most of it runs in Tamil and English.
 
-## <img src="https://api.iconify.design/ph/stack-bold.svg?color=%23FF8A3D" width="26" height="26" align="center" alt=""/> &nbsp;Stack
+## <img src="https://api.iconify.design/ph/stack-bold.svg?color=%235BA150" width="26" height="26" align="center" alt=""/> &nbsp;Stack
 
 
 
@@ -54,7 +56,7 @@ cabinets that unlock, cards that print. Most of it runs in Tamil and English.
 
 </div>
 
-## <img src="https://api.iconify.design/ph/cube-bold.svg?color=%23FF8A3D" width="26" height="26" align="center" alt=""/> &nbsp;Projects
+## <img src="https://api.iconify.design/ph/cube-bold.svg?color=%235BA150" width="26" height="26" align="center" alt=""/> &nbsp;Projects
 
 
 
@@ -152,32 +154,33 @@ Voice assistant with an animated neon face
 </tr>
 </table>
 
-## <img src="https://api.iconify.design/ph/chart-line-up-bold.svg?color=%23FF8A3D" width="26" height="26" align="center" alt=""/> &nbsp;Activity
+## <img src="https://api.iconify.design/ph/chart-line-up-bold.svg?color=%235BA150" width="26" height="26" align="center" alt=""/> &nbsp;Activity
 
 
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aravindkernel&show_icons=true&hide_border=true&bg_color=05060A&title_color=FF8A3D&icon_color=7C5CFF&text_color=C9D1D9" alt="stats"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindkernel&layout=compact&hide_border=true&bg_color=05060A&title_color=FF8A3D&text_color=C9D1D9" alt="languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aravindkernel&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=5BA150&icon_color=C9A227&text_color=C9D1D9" alt="stats"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindkernel&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=5BA150&text_color=C9D1D9" alt="languages"/>
 
 <br/>
 
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=aravindkernel&hide_border=true&background=05060A&ring=FF8A3D&fire=7C5CFF&currStreakLabel=FF8A3D" alt="streak"/>
+<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=aravindkernel&hide_border=true&background=0B0F0C&ring=5BA150&fire=C9A227&currStreakLabel=5BA150" alt="streak"/>
 
 </div>
 
-## <img src="https://api.iconify.design/ph/paper-plane-tilt-bold.svg?color=%23FF8A3D" width="26" height="26" align="center" alt=""/> &nbsp;Contact
+## <img src="https://api.iconify.design/ph/paper-plane-tilt-bold.svg?color=%235BA150" width="26" height="26" align="center" alt=""/> &nbsp;Contact
 
 
 
 <div align="center">
 
-<a href="mailto:saravind7890@gmail.com"><img src="https://img.shields.io/badge/Email-05060A?style=for-the-badge&logo=gmail&logoColor=FF8A3D" alt="Email"/></a>
-<a href="https://github.com/aravindkernel"><img src="https://img.shields.io/badge/GitHub-05060A?style=for-the-badge&logo=github&logoColor=FF8A3D" alt="GitHub"/></a>
+<a href="mailto:saravind7890@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F0C?style=for-the-badge&logo=gmail&logoColor=5BA150" alt="Email"/></a>
+<a href="https://github.com/aravindkernel"><img src="https://img.shields.io/badge/GitHub-0B0F0C?style=for-the-badge&logo=github&logoColor=5BA150" alt="GitHub"/></a>
 
 <br/><br/>
 
-<sub>Built with Blender and Cycles. Rendered on a laptop with no GPU.</sub>
+<sub>Rendered in Blender with Cycles on a laptop with no GPU.<br/>
+Circuit board model and studio HDRI from Poly Haven (CC0).</sub>
 
 </div>
