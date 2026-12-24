@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="hero.gif" width="100%" alt="ARAVIND KERNEL"/>
+<img src="hero-amber.gif" width="100%" alt="ARAVIND KERNEL"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=700&color=FF8A3D&center=true&vCenter=true&width=760&lines=Aravind+S+%7C+AI+%26+Computer+Vision+Engineer;Python+%E2%80%A2+Java+Spring+Boot+%E2%80%A2+Rust;Software+that+talks+to+real+hardware;Writing+an+operating+system+in+Rust" alt="intro"/>
 
 <br/>
 
-<img src="avatar.gif" width="300" alt="kernel core"/>
+<img src="avatar-amber.gif" width="300" alt="kernel core"/>
 
 <br/><br/>
 
